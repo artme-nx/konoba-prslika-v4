@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Konoba Prslika — Otok Zlarin · Dalmacija</title>
+<meta name="description" content="Konoba Prslika, obiteljska konoba na otoku Zlarinu kraj Šibenika. Terasa pod stoljetnom maslinom, rafinirana dalmatinska kuhinja i namirnice iz vlastitog vrta. TripAdvisor #1 na Zlarinu, Gault&Millau Hrvatska." />
+<link rel="canonical" href="https://artme-nx.github.io/konoba-prslika-v4/" />
+<meta property="og:type" content="restaurant" />
+<meta property="og:title" content="Konoba Prslika — Otok Zlarin · Dalmacija" />
+<meta property="og:description" content="Obiteljska konoba na otoku Zlarinu. Terasa pod stoljetnom maslinom, rafinirana dalmatinska kuhinja, namirnice iz vlastitog vrta." />
+<meta property="og:url" content="https://artme-nx.github.io/konoba-prslika-v4/" />
+<meta property="og:locale" content="hr_HR" />
+<meta name="theme-color" content="#F5F4F1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Konoba Prslika",
+  "servesCuisine": ["Dalmatian", "Mediterranean", "Croatian"],
+  "priceRange": "$$$",
+  "image": "https://artme-nx.github.io/konoba-prslika-v4/",
+  "url": "https://artme-nx.github.io/konoba-prslika-v4/",
+  "telephone": "+385996917026",
+  "email": "antonio.makale@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Zlarin",
+    "addressRegion": "Šibensko-kninska županija",
+    "addressCountry": "HR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 43.6928, "longitude": 15.8472 },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "220"
+  }
+}
+</script>
+<style>
+  :root{
+    --bg:#F5F4F1;
+    --bg-alt:#EBEAE2;
+    --text:#2C2924;
+    --mid:#7C7570;
+    --accent:#C4612A;
+    --stone:#9C938C;
+    --serif:"Fraunces", Georgia, serif;
+    --sans:"DM Sans", system-ui, sans-serif;
+    --ease:cubic-bezier(.16,1,.3,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.7;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--accent);color:var(--bg)}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+
+  /* ---------- type ---------- */
+  .eyebrow{
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--mid);font-weight:500;
+  }
+  h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:.02em;line-height:1.08}
+  .display{font-size:clamp(40px,7vw,92px)}
+  .h2{font-size:clamp(32px,5vw,60px)}
+  .h3{font-size:clamp(24px,3.2vw,38px)}
+  p.lead{font-size:clamp(20px,2.4vw,28px);line-height:1.5;font-family:var(--serif);font-weight:300}
+  .muted{color:var(--mid)}
+
+  /* ---------- layout ---------- */
+  .wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+  section{position:relative}
+  .pad{padding:clamp(72px,12vw,150px) 0}
+  .line{height:1px;background:rgba(44,41,36,.14);border:0}
+
+  /* ---------- preloader ---------- */
+  .preloader{
+    position:fixed;inset:0;z-index:9999;background:var(--bg);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .preloader-logo{
+    font-family:var(--serif);font-weight:300;font-size:clamp(34px,6vw,62px);
+    letter-spacing:.22em;color:var(--text);overflow:hidden;
+  }
+  .preloader-logo span{display:inline-block}
+
+  /* ---------- cursor ---------- */
+  .cursor{
+    position:fixed;top:0;left:0;width:9px;height:9px;border-radius:50%;
+    background:var(--accent);pointer-events:none;z-index:10000;
+    transform:translate(-50%,-50%);mix-blend-mode:normal;
+  }
+  @media (hover:none),(pointer:coarse){.cursor{display:none}}
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed;top:0;left:0;width:100%;z-index:800;
+    transition:background .5s var(--ease),box-shadow .5s var(--ease);
+  }
+  header.solid{background:rgba(245,244,241,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(44,41,36,.08)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{font-family:var(--serif);font-size:22px;letter-spacing:.16em;text-transform:uppercase;font-weight:400}
+  .nav-right{display:flex;align-items:center;gap:30px}
+  .nav-links{display:flex;gap:28px}
+  .nav-links a{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);transition:color .3s}
+  .nav-links a:hover{color:var(--text)}
+  .lang{display:flex;gap:8px;font-size:11px;letter-spacing:.08em;color:var(--stone)}
+  .lang button{background:none;border:0;color:inherit;cursor:pointer;font-family:var(--sans);letter-spacing:.08em;padding:2px 1px}
+  .lang button.on{color:var(--accent)}
+  .btn-res{
+    font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);
+    border:1px solid var(--accent);padding:11px 20px;border-radius:40px;background:none;cursor:pointer;
+    font-family:var(--sans);transition:background .35s var(--ease),color .35s var(--ease);
+  }
+  .btn-res:hover{background:var(--accent);color:var(--bg)}
+  .burger{display:none;background:none;border:0;cursor:pointer;flex-direction:column;gap:5px;padding:6px}
+  .burger span{display:block;width:24px;height:1.5px;background:var(--text);transition:.3s}
+
+  /* ---------- mobile menu ---------- */
+  .mobile-menu{
+    position:fixed;inset:0;z-index:780;background:var(--bg);
+    transform:translateY(-100%);transition:transform .6s var(--ease);
+    display:flex;flex-direction:column;justify-content:center;padding:0 28px;
+  }
+  .mobile-menu.open{transform:translateY(0)}
+  .mobile-menu a{font-family:var(--serif);font-size:34px;font-weight:300;padding:12px 0;color:var(--text)}
+  .mobile-menu .lang{margin-top:36px;font-size:14px}
+
+  /* ---------- hero ---------- */
+  .hero{min-height:100svh;display:flex;align-items:flex-end;position:relative;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:var(--bg-alt);overflow:hidden}
+  .hero-bg::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(28,25,21,.10) 0%,rgba(28,25,21,.02) 35%,rgba(28,25,21,.42) 100%);
+  }
+  .hero-bg img{width:100%;height:100%;object-fit:cover;will-change:transform}
+  .hero-inner{position:relative;z-index:2;width:100%;padding-bottom:clamp(48px,8vw,92px)}
+  .hero-eyebrow{color:rgba(245,244,241,.85);margin-bottom:22px}
+  .hero h1{color:#F5F4F1;max-width:14ch}
+  .hero .word{display:inline-block;overflow:hidden;vertical-align:top}
+  .hero .word i{display:inline-block;font-style:normal}
+  .scroll-ind{
+    position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,244,241,.8);
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+  }
+  .scroll-ind .bar{width:1px;height:38px;background:rgba(245,244,241,.5);position:relative;overflow:hidden}
+  .scroll-ind .bar::after{content:"";position:absolute;top:-100%;left:0;width:100%;height:100%;background:var(--bg);animation:drop 2s var(--ease) infinite}
+  @keyframes drop{0%{top:-100%}60%,100%{top:100%}}
+
+  /* ---------- manifest ---------- */
+  .manifest{text-align:left}
+  .manifest .lead{max-width:680px;margin-top:30px}
+  .manifest .lead .accent{color:var(--accent);font-style:italic}
+
+  /* ---------- menu / jelovnik ---------- */
+  .grid-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:54px}
+  .menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+  .dish{
+    padding:34px 0;border-top:1px solid rgba(44,41,36,.14);
+    display:flex;gap:22px;align-items:baseline;
+  }
+  .dish:nth-child(odd){padding-right:40px}
+  .dish:nth-child(even){padding-left:40px;border-left:1px solid rgba(44,41,36,.14)}
+  .dish .num{font-family:var(--serif);font-size:13px;color:var(--accent);letter-spacing:.05em;flex-shrink:0;padding-top:3px}
+  .dish .body h3{font-size:clamp(21px,2.4vw,28px);margin-bottom:7px}
+  .dish .body p{font-size:14.5px;color:var(--mid);line-height:1.55}
+
+  /* ---------- vrt ---------- */
+  .vrt{background:var(--bg-alt)}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,100px);align-items:center}
+  .split .h2{margin:18px 0 26px}
+  .vrt-img{aspect-ratio:4/5;background:var(--stone);overflow:hidden;position:relative}
+  .vrt-img img{width:100%;height:100%;object-fit:cover}
+  .vrt ul{list-style:none;margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+  .vrt ul li{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mid);border:1px solid rgba(44,41,36,.18);padding:7px 14px;border-radius:30px}
+
+  /* ---------- galerija ---------- */
+  .gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;grid-auto-rows:minmax(120px,auto)}
+  .gitem{overflow:hidden;background:var(--bg-alt);position:relative}
+  .gitem img{width:100%;height:100%;object-fit:cover;will-change:clip-path}
+  .gitem.tall{grid-column:span 5;grid-row:span 2;aspect-ratio:4/5}
+  .gitem.wide{grid-column:span 7;aspect-ratio:16/10}
+  .gitem.wide2{grid-column:span 7;aspect-ratio:16/11}
+  .gitem.sq{grid-column:span 5;aspect-ratio:1/1}
+
+  /* ---------- otok ---------- */
+  .otok{background:var(--text);color:var(--bg)}
+  .otok .eyebrow{color:var(--stone)}
+  .otok .h2{color:var(--bg);max-width:16ch;margin:18px 0 30px}
+  .otok p{color:rgba(245,244,241,.72);max-width:600px}
+  .otok .facts{display:flex;gap:48px;flex-wrap:wrap;margin-top:54px}
+  .otok .facts div span{display:block}
+  .otok .facts .k{font-family:var(--serif);font-size:34px;color:var(--bg);font-weight:300}
+  .otok .facts .v{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--stone);margin-top:6px}
+
+  /* ---------- reviews ---------- */
+  .reviews{text-align:center}
+  .reviews .strip{display:flex;justify-content:center;align-items:center;gap:clamp(24px,5vw,72px);flex-wrap:wrap;margin-top:8px}
+  .reviews .strip .it{display:flex;flex-direction:column;gap:6px}
+  .reviews .strip .it b{font-family:var(--serif);font-weight:300;font-size:clamp(22px,3vw,34px)}
+  .reviews .strip .it span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+  .reviews .div{width:1px;height:48px;background:rgba(44,41,36,.16)}
+
+  /* ---------- posjeta ---------- */
+  .posjeta .split{align-items:start}
+  .contact-line{margin:8px 0;display:flex;flex-direction:column;gap:4px}
+  .contact-line a{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);font-weight:300;transition:color .3s}
+  .contact-line a:hover{color:var(--accent)}
+  .contact-line span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+  .note{font-size:13.5px;color:var(--mid);margin-top:28px;max-width:42ch}
+  form .field{margin-bottom:20px;border-bottom:1px solid rgba(44,41,36,.22)}
+  form label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:7px}
+  form input,form textarea{
+    width:100%;background:none;border:0;font-family:var(--sans);font-size:16px;color:var(--text);
+    padding:4px 0 12px;resize:none;
+  }
+  form input:focus,form textarea:focus{outline:none}
+  form .submit{
+    margin-top:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--bg);
+    background:var(--accent);border:0;padding:15px 34px;border-radius:40px;cursor:pointer;
+    font-family:var(--sans);transition:opacity .3s;
+  }
+  form .submit:hover{opacity:.85}
+
+  /* ---------- location ---------- */
+  .location{background:var(--bg-alt)}
+  .location .map-link{
+    display:inline-flex;align-items:center;gap:10px;margin-top:22px;
+    font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);
+    border-bottom:1px solid var(--accent);padding-bottom:4px;transition:gap .3s var(--ease);
+  }
+  .location .map-link:hover{gap:16px}
+
+  /* ---------- footer ---------- */
+  footer{padding:64px 0 100px}
+  .foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:32px;align-items:flex-end}
+  .foot-logo{font-family:var(--serif);font-size:clamp(40px,9vw,108px);font-weight:300;letter-spacing:.04em;line-height:1}
+  .foot-meta{font-size:13px;color:var(--mid);line-height:1.9;text-align:right}
+  .foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:54px;font-size:12px;color:var(--stone);letter-spacing:.04em}
+
+  /* ---------- reservation panel ---------- */
+  .res-panel{
+    position:fixed;top:0;right:0;width:min(460px,100vw);height:100svh;z-index:900;
+    background:var(--bg);transform:translateX(100%);overflow-y:auto;
+    padding:clamp(36px,6vw,56px) clamp(28px,5vw,44px);box-shadow:-20px 0 60px rgba(44,41,36,.14);
+  }
+  .res-panel .close{position:absolute;top:24px;right:24px;background:none;border:0;cursor:pointer;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid)}
+  .res-panel .h3{margin:30px 0 8px}
+  .res-overlay{position:fixed;inset:0;z-index:880;background:rgba(28,25,21,.4);opacity:0;pointer-events:none;transition:opacity .4s}
+  .res-overlay.on{opacity:1;pointer-events:all}
+
+  /* ---------- mobile reserve bar ---------- */
+  .mob-bar{
+    position:fixed;bottom:0;left:0;width:100%;z-index:700;display:none;
+    background:var(--accent);
+  }
+  .mob-bar a{display:block;text-align:center;color:var(--bg);padding:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+
+  /* ---------- reveal base ---------- */
+  [data-reveal]{opacity:0;transform:translateY(22px)}
+  .ready [data-reveal]{transition:opacity .9s var(--ease),transform .9s var(--ease)}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:860px){
+    .nav-links{display:none}
+    .btn-res{display:none}
+    .nav-right .lang{display:none}
+    .burger{display:flex}
+    .menu-grid{grid-template-columns:1fr}
+    .dish:nth-child(odd),.dish:nth-child(even){padding-left:0;padding-right:0;border-left:0}
+    .dish:nth-child(even){border-top:1px solid rgba(44,41,36,.14)}
+    .split{grid-template-columns:1fr;gap:40px}
+    .vrt-img{aspect-ratio:16/11;order:-1}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .gitem.tall,.gitem.wide,.gitem.wide2,.gitem.sq{grid-column:span 1;grid-row:auto}
+    .gitem.tall{aspect-ratio:4/5}
+    .reviews .div{display:none}
+    .mob-bar{display:block}
+    footer{padding-bottom:120px}
+    .foot-meta{text-align:left}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    [data-reveal]{opacity:1!important;transform:none!important}
+    .gitem img,.hero-bg img{clip-path:none!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"></div>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-logo"><span>PRSLIKA</span></div>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" data-cursor>Prslika</a>
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="#jelovnik">Jelovnik</a>
+        <a href="#vrt">Iz vrta</a>
+        <a href="#galerija">Galerija</a>
+        <a href="#otok">Zlarin</a>
+        <a href="#posjeta">Posjeta</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Jezik">
+        <button class="on" data-lang>HR</button>
+        <button data-lang>EN</button>
+        <button data-lang>DE</button>
+      </div>
+      <button class="btn-res" data-open-res>Rezervacija</button>
+      <button class="burger" id="burger" aria-label="Izbornik"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#jelovnik" data-mclose>Jelovnik</a>
+  <a href="#vrt" data-mclose>Iz vrta</a>
+  <a href="#galerija" data-mclose>Galerija</a>
+  <a href="#otok" data-mclose>Otok Zlarin</a>
+  <a href="#posjeta" data-mclose>Posjeta</a>
+  <div class="lang">
+    <button class="on" data-lang>HR</button>
+    <button data-lang>EN</button>
+    <button data-lang>DE</button>
+  </div>
+</div>
+
+<span id="top"></span>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1445498527969-7e72d54e9385?auto=format&fit=crop&w=1600&q=80" alt="Terasa pod maslinom" onerror="this.style.display='none'" />
+  </div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow hero-eyebrow">Obiteljska konoba · Otok Zlarin · Dalmacija</p>
+    <h1 class="display" id="heroTitle">Stol pod stoljetnom maslinom.</h1>
+  </div>
+  <div class="scroll-ind" aria-hidden="true"><span>Skrolaj</span><span class="bar"></span></div>
+</section>
+
+<!-- MANIFEST -->
+<section class="pad manifest">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Konoba Prslika</p>
+    <p class="lead" data-reveal>
+      Na otoku Zlarinu, dvjestotinjak metara od luke, obitelj Makale već desetak godina
+      poslužuje <span class="accent">rafiniranu dalmatinsku kuhinju</span> za stolovima u sjeni
+      stoljetne masline. Riba iz mora, povrće i začini iz vlastitoga vrta, maslinovo ulje i
+      lokalno vino — pripremljeni s pažnjom i posloženi kao na slici.
+    </p>
+  </div>
+</section>
+
+<hr class="line" />
+
+<!-- JELOVNIK -->
+<section class="pad" id="jelovnik">
+  <div class="wrap">
+    <div class="grid-head">
+      <div>
+        <p class="eyebrow" data-reveal>Jelovnik</p>
+        <h2 class="h2" data-reveal style="margin-top:14px">Što danas dolazi na stol</h2>
+      </div>
+      <p class="muted" data-reveal style="max-width:34ch;font-size:14.5px">
+        Jelovnik se mijenja s ulovom i sezonom u vrtu. Niže su jela po kojima nas pamte.
+      </p>
+    </div>
+    <div class="menu-grid">
+      <div class="dish" data-reveal><span class="num">01</span><div class="body"><h3>Svježa riba i plodovi mora</h3><p>Dnevni ulov s pučine pred Zlarinom — na žaru, s maslinovim uljem i vrtnim začinima.</p></div></div>
+      <div class="dish" data-reveal><span class="num">02</span><div class="body"><h3>Janjetina ispod peke</h3><p>Meso polako pečeno pod pekom, na tradiciji otoka, uz krumpir i ružmarin iz vrta.</p></div></div>
+      <div class="dish" data-reveal><span class="num">03</span><div class="body"><h3>Domaća tjestenina</h3><p>Ručno razvaljana tjestenina s plodovima mora ili sezonskim umakom iz vrta.</p></div></div>
+      <div class="dish" data-reveal><span class="num">04</span><div class="body"><h3>Povrće iz vrta</h3><p>Ono što je ujutro ubrano — pečeno, na salatu ili kao prilog, s maslinovim uljem.</p></div></div>
+      <div class="dish" data-reveal><span class="num">05</span><div class="body"><h3>Brudet i lešo riba</h3><p>Dalmatinski brudet i lešada — spori okusi mora, kruh i palenta uz njih.</p></div></div>
+      <div class="dish" data-reveal><span class="num">06</span><div class="body"><h3>Domaći deserti</h3><p>Slatki završetak po obiteljskom receptu, uz čašu lokalnoga vina ili rakije.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- IZ VRTA -->
+<section class="pad vrt" id="vrt">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow" data-reveal>Iz vrta na stol</p>
+      <h2 class="h2" data-reveal>Vrt je naša smočnica.</h2>
+      <p class="muted" data-reveal>
+        Velik dio onoga što poslužujemo izraste nekoliko koraka od stola. Rajčica, tikvice,
+        zelje, ružmarin, lovor i maslinovo ulje dolaze iz vlastitoga vrta i maslinika — ubrani
+        istoga dana, bez puta i bez čekanja. Ostalo nosi more i otok.
+      </p>
+      <ul data-reveal>
+        <li>Vrtno povrće</li><li>Svježi začini</li><li>Maslinovo ulje</li><li>Lokalno vino</li><li>Riba iz mora</li>
+      </ul>
+    </div>
+    <div class="vrt-img" data-img-reveal>
+      <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=1200&q=80" alt="Povrće iz vrta" loading="lazy" onerror="this.style.display='none'" />
+    </div>
+  </div>
+</section>
+
+<!-- GALERIJA -->
+<section class="pad" id="galerija">
+  <div class="wrap">
+    <div class="grid-head">
+      <div>
+        <p class="eyebrow" data-reveal>Galerija</p>
+        <h2 class="h2" data-reveal style="margin-top:14px">Maslina, kamen i tanjur</h2>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="gitem tall" data-img-reveal><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80" alt="Stoljetna maslina" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gitem wide" data-img-reveal><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="Rafinirano jelo" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gitem sq" data-img-reveal><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80" alt="Dalmatinska plata" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gitem wide2" data-img-reveal><img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1400&q=80" alt="Kameni zid i terasa" loading="lazy" onerror="this.style.display='none'" /></div>
+      <div class="gitem sq" data-img-reveal><img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1000&q=80" alt="Svježa riba" loading="lazy" onerror="this.style.display='none'" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- OTOK ZLARIN -->
+<section class="pad otok" id="otok">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Otok Zlarin</p>
+    <h2 class="h2" data-reveal>Otok bez automobila, na dohvat brodom.</h2>
+    <p data-reveal>
+      Zlarin je tih dalmatinski otok kraj Šibenika do kojega se stiže isključivo brodom —
+      na njemu nema automobila. Konoba je tek dvjestotinjak metara od luke, okružena
+      mediteranskim zelenilom i starim kamenim zidovima. Dolazak je dio doživljaja.
+    </p>
+    <div class="facts" data-reveal>
+      <div><span class="k">~200 m</span><span class="v">Od luke</span></div>
+      <div><span class="k">Bez auta</span><span class="v">Pješice ili brodom</span></div>
+      <div><span class="k">Šibenik</span><span class="v">Vožnja brodom</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="pad reviews">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal style="margin-bottom:34px">Priznanja</p>
+    <div class="strip">
+      <div class="it" data-reveal><b>Gault&Millau</b><span>Hrvatska</span></div>
+      <div class="div"></div>
+      <div class="it" data-reveal><b>#1 na Zlarinu</b><span>TripAdvisor</span></div>
+      <div class="div"></div>
+      <div class="it" data-reveal><b>220 recenzija</b><span>Ocjena 4.8</span></div>
+      <div class="div"></div>
+      <div class="it" data-reveal><b>Šibenska regija</b><span>Među vodećima</span></div>
+    </div>
+  </div>
+</section>
+
+<hr class="line" />
+
+<!-- POSJETA -->
+<section class="pad posjeta" id="posjeta">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow" data-reveal>Posjeta</p>
+      <h2 class="h2" data-reveal style="margin:14px 0 28px">Rezervirajte stol</h2>
+      <div class="contact-line" data-reveal>
+        <span>Telefon</span>
+        <a href="tel:+385996917026">+385 99 691 7026</a>
+      </div>
+      <div class="contact-line" data-reveal style="margin-top:18px">
+        <span>E-pošta</span>
+        <a href="mailto:antonio.makale@gmail.com">antonio.makale@gmail.com</a>
+      </div>
+      <p class="note" data-reveal>
+        Rezervacije primamo telefonom ili e-poštom — nemamo online sustav. Govorimo
+        hrvatski, engleski i njemački. Voditelj: Antonio Makale.
+      </p>
+    </div>
+    <div data-reveal>
+      <form onsubmit="event.preventDefault();var n=encodeURIComponent(this.ime.value);var d=encodeURIComponent(this.dan.value);var p=encodeURIComponent(this.poruka.value);window.location.href='mailto:antonio.makale@gmail.com?subject=Rezervacija%20-%20Konoba%20Prslika&body=Ime:%20'+n+'%0ATermin:%20'+d+'%0A%0A'+p;">
+        <div class="field"><label for="ime">Ime i prezime</label><input id="ime" name="ime" type="text" required autocomplete="name" /></div>
+        <div class="field"><label for="dan">Datum i broj gostiju</label><input id="dan" name="dan" type="text" placeholder="npr. 12. srpnja, 4 osobe" required /></div>
+        <div class="field"><label for="poruka">Poruka</label><textarea id="poruka" name="poruka" rows="3"></textarea></div>
+        <button class="submit" type="submit">Pošalji upit</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="pad location">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow" data-reveal>Lokacija</p>
+      <h2 class="h2" data-reveal style="margin:14px 0 22px">Zlarin, Dalmacija</h2>
+      <p class="muted" data-reveal>
+        Otok Zlarin, dvjestotinjak metara od luke. Do otoka se stiže brodskom linijom iz
+        Šibenika — provjerite raspored plovidbe prije dolaska.
+      </p>
+      <a class="map-link" data-reveal href="https://www.google.com/maps/search/?api=1&query=Konoba+Prslika+Zlarin" target="_blank" rel="noopener">Otvori na Google kartama →</a>
+    </div>
+    <div data-reveal>
+      <p class="eyebrow" style="margin-bottom:16px">Dolazak brodom</p>
+      <p class="muted" style="font-size:15px">
+        Zlarin je otok bez automobila. Trajekt i brzobrodske linije polaze iz šibenske luke do
+        zlarinske rive, odakle je konoba kratka šetnja kroz mediteransko zelenilo.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-logo">Prslika</div>
+      <div class="foot-meta">
+        Konoba Prslika · Otok Zlarin<br />
+        Šibensko-kninska županija, Hrvatska<br />
+        <a href="tel:+385996917026">+385 99 691 7026</a><br />
+        <a href="mailto:antonio.makale@gmail.com">antonio.makale@gmail.com</a>
+      </div>
+    </div>
+    <hr class="line" style="margin:40px 0" />
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Konoba Prslika — obitelj Makale</span>
+      <span>HR · EN · DE</span>
+    </div>
+  </div>
+</footer>
+
+<!-- RESERVATION PANEL -->
+<div class="res-overlay" id="resOverlay"></div>
+<aside class="res-panel" id="resPanel" aria-hidden="true">
+  <button class="close" data-close-res>Zatvori ✕</button>
+  <p class="eyebrow" style="margin-top:14px">Rezervacija</p>
+  <h3 class="h3">Javite nam se</h3>
+  <p class="muted" style="font-size:15px;margin-bottom:30px">
+    Stol rezervirate telefonom ili e-poštom. Rado pomažemo na hrvatskom, engleskom i njemačkom.
+  </p>
+  <div class="contact-line"><span>Telefon</span><a href="tel:+385996917026">+385 99 691 7026</a></div>
+  <div class="contact-line" style="margin-top:18px"><span>E-pošta</span><a href="mailto:antonio.makale@gmail.com">antonio.makale@gmail.com</a></div>
+  <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Konoba+Prslika+Zlarin" target="_blank" rel="noopener" style="display:inline-flex;color:var(--accent);border-bottom:1px solid var(--accent);margin-top:34px;align-items:center;gap:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding-bottom:4px">Pronađi nas →</a>
+</aside>
+
+<!-- MOBILE RESERVE BAR -->
+<div class="mob-bar"><a href="tel:+385996917026">Rezerviraj telefonom · +385 99 691 7026</a></div>
+
+<!-- SCRIPTS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasGSAP = typeof gsap !== 'undefined';
+
+  /* ---- preloader ---- */
+  var pre = document.getElementById('preloader');
+  function startReveals(){ document.body.classList.add('ready'); initReveals(); }
+  function hidePre(){
+    if(!pre) return;
+    if(hasGSAP && !reduce){
+      gsap.to(pre,{opacity:0,duration:.6,ease:'power2.out',onComplete:function(){pre.style.display='none';}});
+    } else { pre.style.display='none'; }
+  }
+  if(hasGSAP && !reduce){
+    var tl = gsap.timeline();
+    tl.from('.preloader-logo span',{yPercent:120,opacity:0,duration:.9,ease:'power3.out'})
+      .to('.preloader-logo',{opacity:1,duration:.5},'+=.5')
+      .add(function(){ hidePre(); heroIn(); });
+    setTimeout(startReveals, 700);
+  } else {
+    hidePre(); startReveals();
+  }
+
+  /* ---- lenis + gsap sync ---- */
+  var lenis=null;
+  if(typeof Lenis !== 'undefined' && !reduce){
+    lenis = new Lenis({ duration:1.15, easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t));}, smoothWheel:true });
+    if(hasGSAP){
+      gsap.registerPlugin(ScrollTrigger);
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(function(time){ lenis.raf(time*1000); });
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      function raf(t){ lenis.raf(t); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+    }
+  } else if(hasGSAP){
+    gsap.registerPlugin(ScrollTrigger);
+  }
+
+  /* ---- hero title split ---- */
+  var hero = document.getElementById('heroTitle');
+  if(hero){
+    var words = hero.textContent.trim().split(' ');
+    hero.innerHTML = words.map(function(w){return '<span class="word"><i>'+w+'</i></span>';}).join(' ');
+  }
+  function heroIn(){
+    if(!hasGSAP || reduce || !hero) return;
+    gsap.from(hero.querySelectorAll('.word i'),{yPercent:115,duration:1,stagger:.09,ease:'power3.out'});
+    gsap.from('.hero-eyebrow',{opacity:0,y:14,duration:.9,delay:.25,ease:'power2.out'});
+  }
+  if(reduce || !hasGSAP){ /* hero stays visible */ }
+
+  /* ---- header solid ---- */
+  var header = document.getElementById('header');
+  function onScroll(){ if(window.scrollY>60) header.classList.add('solid'); else header.classList.remove('solid'); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* ---- scroll reveals ---- */
+  function initReveals(){
+    if(reduce){ return; }
+    if(hasGSAP){
+      gsap.utils.toArray('[data-reveal]').forEach(function(el){
+        gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power3.out',
+          scrollTrigger:{trigger:el,start:'top 88%'}});
+      });
+      gsap.utils.toArray('[data-img-reveal] img').forEach(function(img){
+        gsap.fromTo(img,{clipPath:'inset(100% 0 0 0)',scale:1.08},
+          {clipPath:'inset(0% 0 0 0)',scale:1,duration:1.2,ease:'power3.inOut',
+           scrollTrigger:{trigger:img,start:'top 82%'}});
+      });
+      /* hero parallax */
+      gsap.to('.hero-bg img',{yPercent:16,ease:'none',
+        scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}});
+    } else {
+      document.querySelectorAll('[data-reveal]').forEach(function(el){
+        el.style.opacity=1; el.style.transform='none';
+      });
+    }
+  }
+
+  /* ---- custom cursor ---- */
+  var cursor = document.querySelector('.cursor');
+  if(cursor && window.matchMedia('(hover:hover) and (pointer:fine)').matches && hasGSAP){
+    window.addEventListener('mousemove',function(e){
+      gsap.to(cursor,{x:e.clientX,y:e.clientY,duration:.35,ease:'power2.out'});
+    });
+    document.querySelectorAll('a,button,[data-cursor]').forEach(function(el){
+      el.addEventListener('mouseenter',function(){gsap.to(cursor,{scale:2.6,duration:.25});});
+      el.addEventListener('mouseleave',function(){gsap.to(cursor,{scale:1,duration:.25});});
+    });
+  } else if(cursor){ cursor.style.display='none'; }
+
+  /* ---- reservation panel ---- */
+  var panel=document.getElementById('resPanel'), ov=document.getElementById('resOverlay');
+  function openRes(){
+    if(hasGSAP && !reduce){ gsap.to(panel,{xPercent:-100,duration:.55,ease:'power3.out'}); }
+    else { panel.style.transform='translateX(0)'; }
+    ov.classList.add('on'); panel.setAttribute('aria-hidden','false');
+    if(lenis) lenis.stop(); document.body.style.overflow='hidden';
+  }
+  function closeRes(){
+    if(hasGSAP && !reduce){ gsap.to(panel,{xPercent:0,duration:.45,ease:'power3.in'}); }
+    else { panel.style.transform='translateX(100%)'; }
+    ov.classList.remove('on'); panel.setAttribute('aria-hidden','true');
+    if(lenis) lenis.start(); document.body.style.overflow='';
+  }
+  document.querySelectorAll('[data-open-res]').forEach(function(b){b.addEventListener('click',openRes);});
+  document.querySelectorAll('[data-close-res]').forEach(function(b){b.addEventListener('click',closeRes);});
+  ov.addEventListener('click',closeRes);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeRes();});
+
+  /* ---- mobile menu ---- */
+  var burger=document.getElementById('burger'), mm=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){ mm.classList.toggle('open'); });
+  document.querySelectorAll('[data-mclose]').forEach(function(a){a.addEventListener('click',function(){mm.classList.remove('open');});});
+
+  /* ---- anchor smooth scroll ---- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href'); if(id.length<2) return;
+      var t=document.querySelector(id); if(!t) return;
+      e.preventDefault(); mm.classList.remove('open');
+      if(lenis){ lenis.scrollTo(t,{offset:-60}); }
+      else { t.scrollIntoView({behavior:reduce?'auto':'smooth'}); }
+    });
+  });
+
+  /* ---- lang switch (visual) ---- */
+  document.querySelectorAll('[data-lang]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var grp=b.parentNode;
+      grp.querySelectorAll('[data-lang]').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+    });
+  });
+})();
+</script>
+</body>
+</html>
